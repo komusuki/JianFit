@@ -6,6 +6,7 @@ import '../models/coach_voice.dart';
 import '../models/strictness.dart';
 import '../services/cue_speaker.dart';
 import '../services/settings_service.dart';
+import 'about_screen.dart';
 import 'camera_test_screen.dart';
 
 class SettingsScreen extends StatefulWidget {
@@ -177,6 +178,17 @@ class _SettingsScreenState extends State<SettingsScreen> {
                         : null,
                     onTap: () => SettingsService.savePalette(p),
                   ),
+                const SizedBox(height: 24),
+                ListTile(
+                  contentPadding: EdgeInsets.zero,
+                  leading: const Icon(Icons.info_outline),
+                  title: const Text('About us'),
+                  trailing: const Icon(Icons.chevron_right),
+                  onTap: () => Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (_) => const AboutScreen()),
+                  ),
+                ),
                 // Hidden in release builds: only debug builds show it.
                 if (kDebugMode) ...[
                   const SizedBox(height: 24),
