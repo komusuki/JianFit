@@ -69,4 +69,4 @@ The app has four tabs: **Today**, **Exercises**, **History** and **Settings**.
 
 ## Project
 
-JianFit was built in 3 weeks by a 3-person team for an introductory AI course, using Flutter and Google ML Kit pose detection.
+JianFit was built by a 3-person team for an introductory AI course, using Flutter and Google ML Kit pose detection.
